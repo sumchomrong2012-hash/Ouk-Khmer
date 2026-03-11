@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --perspective-1200: 1200px;
+  --rotate-x-20: 20deg;
+}
+
+@layer utilities {
+  .perspective-\[1200px\] {
+    perspective: 1200px;
+  }
+  .rotate-x-\[20deg\] {
+    transform: rotateX(20deg);
+  }
+}
